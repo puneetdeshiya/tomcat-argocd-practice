@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: tomcat
-          image: puneetdeshiya1/tomcat:9.0.118-jdk8-corretto-al2
+          image: puneetdeshiya1/tomcat:latest
           ports:
             - containerPort: 8080
 
